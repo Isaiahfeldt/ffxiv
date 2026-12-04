@@ -9,6 +9,16 @@ One custom Dalamud repository for these plugins:
 | Dualcast Gem | Movable Red Mage Dualcast/Swiftcast gem | `/dualcastgem` |
 | Auto Grit | Configurable stance for all tanks on combat or PvE duty entry | `/autogrit` |
 
+## Questionable fork — in development
+
+Source: [Isaiahfeldt/Questionable](https://github.com/Isaiahfeldt/Questionable). Experimental BossMod Reborn support is tracked in [draft PR #1](https://github.com/Isaiahfeldt/Questionable/pull/1) on `feature/bossmod-reborn`.
+
+The change adds Reborn detection, combat and solo quest-battle integration, and settings cleanup while preserving original Boss Mod support. Load only one BossMod variant. RSR remains a separate normal-combat option; solo quest battles use the loaded BossMod variant.
+
+**Not yet available through this plugin feed.** The 12 isolated compatibility checks pass, but a full Release build is blocked by upstream ImageSharp 4.1.3 requiring a Six Labors license. Full build and in-game validation are still pending. No Questionable package or download entry has been published here.
+
+Once a licensed build is available and validated, import its versioned `latest.zip` using `scripts/update_repository.py` as described below. The existing repository URL will then provide the fork; users will not need a second feed URL. Do not run upstream and fork copies of Questionable simultaneously.
+
 ## Install
 
 In Dalamud Settings, open Experimental / Custom Plugin Repositories and add:
