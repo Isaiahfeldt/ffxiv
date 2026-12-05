@@ -8,16 +8,17 @@ One custom Dalamud repository for these plugins:
 | Artisan (fork) | Crafting fork with ingredient marketboard open-and-fill shortcut | `/artisan` |
 | Dualcast Gem | Movable Red Mage Dualcast/Swiftcast gem | `/dualcastgem` |
 | Auto Grit | Configurable stance for all tanks on combat or PvE duty entry | `/autogrit` |
+| Questionable (fork) | Quest automation with experimental BossMod Reborn support | `/qst` |
 
-## Questionable fork — in development
+## Questionable fork — available for in-game testing
 
-Source: [Isaiahfeldt/Questionable](https://github.com/Isaiahfeldt/Questionable). Experimental BossMod Reborn support is tracked in [draft PR #1](https://github.com/Isaiahfeldt/Questionable/pull/1) on `feature/bossmod-reborn`.
+**15.756.3.65** is available through this feed. Source: [Isaiahfeldt/Questionable](https://github.com/Isaiahfeldt/Questionable), [exact release source](https://github.com/Isaiahfeldt/Questionable/tree/eb4a9b7fe). BossMod Reborn support was merged in [PR #1](https://github.com/Isaiahfeldt/Questionable/pull/1).
 
-The change adds Reborn detection, combat and solo quest-battle integration, and settings cleanup while preserving original Boss Mod support. Load only one BossMod variant. RSR remains a separate normal-combat option; solo quest battles use the loaded BossMod variant.
+This adds Reborn detection, combat and solo quest-battle integration, and settings cleanup while preserving original Boss Mod support. Load only one BossMod variant. RSR remains a separate normal-combat option; solo quest battles use the loaded BossMod variant.
 
-**Not yet available through this plugin feed.** The 12 isolated compatibility checks pass, but a full Release build is blocked by upstream ImageSharp 4.1.3 requiring a Six Labors license. Full build and in-game validation are still pending. No Questionable package or download entry has been published here.
+The Release build passes with zero warnings/errors, and all 12 isolated compatibility checks pass. Inline quest icons now use Dalamud shared textures instead of ImageSharp, removing that licensed build dependency. **In-game validation remains pending**, including icon appearance, solo-duty movement/actions, and cleanup on completion or cancellation.
 
-Once a licensed build is available and validated, import its versioned `latest.zip` using `scripts/update_repository.py` as described below. The existing repository URL will then provide the fork; users will not need a second feed URL. Do not run upstream and fork copies of Questionable simultaneously.
+Refresh `/xlplugins` and install Questionable from this repository. If Questionable is already installed from another repository, back up its configuration and reinstall from this feed if Dalamud retains the old source. Do not load upstream and fork copies simultaneously. No additional feed URL is required.
 
 ## Install
 
