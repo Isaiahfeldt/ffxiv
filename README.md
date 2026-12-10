@@ -65,6 +65,25 @@ Dagobert 1.14.2.1 adds **Frequency** and **Random extra delay** sliders. A 60-mi
 
 ## Artisan ingredient marketboard shortcut
 
-Artisan **4.0.5.26** removes the toggle. Ctrl+left-click an ingredient name or choose **Search in game marketboard** from its context menu. The shortcut opens a reachable board or uses an open one, then fills the name. **Submit manually with Enter or Search.** Automatic submission has been removed. Shift-click copying remains unchanged.
+Artisan **5.0.2.1** includes the upstream 5.0 list UI and solver updates. The shortcut works in ingredient cards and the table; the toggle remains removed. Ctrl+left-click an ingredient name or choose **Search in game marketboard** from its context menu. The shortcut opens a reachable board or uses an open one, then fills the name. **Submit manually with Enter or Search.** Automatic submission has been removed. Shift-click copying remains unchanged.
 
 Source: [Isaiahfeldt/Artisan](https://github.com/Isaiahfeldt/Artisan). The package includes its original BSD license.
+
+## Current installable updates
+
+- **Artisan 5.0.2.1**: upstream 5.0 UI/solver update, named-list commands (`/artisan retainer-main`), and Ctrl-click/context-menu marketboard fill. Submit searches manually.
+- **Dagobert 1.15.1.0**: upstream localized price-menu fix and optional closing of the retainer list; per-run identity-checked caching, scheduling, random delay, and retainer selection remain available.
+- **Questionable 15.756.3.65**, **Auto Grit 0.2.0.0**, and **Dualcast Gem 0.2.0.0** remain current in this feed.
+
+Refresh Dalamud's plugin installer and install updates. Release builds and custom checks passed; test the changed Artisan list UI and automation in-game.
+
+### Umbra extensions
+
+These install through **Umbra Settings → Plugins**, not the Dalamud feed. Repository owner: `Isaiahfeldt`.
+
+| Repository | Current release |
+| --- | --- |
+| `Umbra.CounterSpyPlugin` | 1.4.0 — name filtering and ignore-party option |
+| `Umbra.ExpandedPanels` | v0.1.5 (asset 0.1.5.1) — persistent grids, transparency, hidden unnamed categories, native Sit/Sleep support |
+
+Both release ZIPs were checked for successful download and archive integrity. Use Umbra's plugin update controls and restart/reload if prompted. Do not load upstream Counter Spy alongside the fork.
