@@ -5,7 +5,7 @@ One custom Dalamud repository for these plugins:
 | Plugin | Purpose | Command |
 | --- | --- | --- |
 | Dagobert | Marketboard pricing with duplicate-item caching and scheduled runs | `/dagobert` |
-| Artisan (fork) | Crafting fork with ingredient marketboard open-and-fill shortcut | `/artisan` |
+| Artisan (fork) | Crafting fork with one-click ingredient marketboard search | `/artisan` |
 | Dualcast Gem | Movable Red Mage Dualcast/Swiftcast gem | `/dualcastgem` |
 | Auto Grit | Configurable stance for all tanks on combat or PvE duty entry | `/autogrit` |
 | Questionable (fork) | Quest automation with experimental BossMod Reborn support | `/qst` |
@@ -65,13 +65,13 @@ Dagobert 1.14.2.1 adds **Frequency** and **Random extra delay** sliders. A 60-mi
 
 ## Artisan ingredient marketboard shortcut
 
-Artisan **5.0.2.1** includes the upstream 5.0 list UI and solver updates. The shortcut works in ingredient cards and the table; the toggle remains removed. Ctrl+left-click an ingredient name or choose **Search in game marketboard** from its context menu. The shortcut opens a reachable board or uses an open one, then fills the name. **Submit manually with Enter or Search.** Automatic submission has been removed. Shift-click copying remains unchanged.
+Artisan **5.0.3.2** is based on upstream 5.0.3. Ctrl+left-click an ingredient name in a crafting list (cards or table), or choose **Search in game marketboard** from its right-click menu. Artisan opens a reachable board or uses the open one, closes any item listing you are viewing, fills in the name, and runs the search. To fill only, untick **Submit marketboard search automatically** in that right-click menu. Shift-click copying is unchanged. In-game validation of automatic search is pending.
 
 Source: [Isaiahfeldt/Artisan](https://github.com/Isaiahfeldt/Artisan). The package includes its original BSD license.
 
 ## Current installable updates
 
-- **Artisan 5.0.2.1**: upstream 5.0 UI/solver update, named-list commands (`/artisan retainer-main`), and Ctrl-click/context-menu marketboard fill. Submit searches manually.
+- **Artisan 5.0.3.2**: upstream 5.0.3, named-list commands (`/artisan retainer-main`), and Ctrl-click/context-menu marketboard search that closes open listings and submits automatically.
 - **Dagobert 1.15.1.0**: upstream localized price-menu fix and optional closing of the retainer list; per-run identity-checked caching, scheduling, random delay, and retainer selection remain available.
 - **Questionable 15.756.3.65**, **Auto Grit 0.2.0.0**, and **Dualcast Gem 0.2.0.0** remain current in this feed.
 
