@@ -115,8 +115,8 @@
     "Author": "the Puni.sh Quest Squad",
     "Name": "Questionable",
     "InternalName": "Questionable",
-    "AssemblyVersion": "15.756.3.65",
-    "Description": "A tiny little quest helper plugin, which does quests for you automatically where possible. Uses navmesh to automatically walk to all quest waypoints, and tries to automatically complete all steps along the way (excluding dungeons, single player duties and combat).\n\nNot all quests are supported, check the discord or git repository for an up-to-date list.\n\nRequired Plugins: vnavmesh, TextAdvance, Lifestream",
+    "AssemblyVersion": "16.1.0.7",
+    "Description": "A tiny little quest helper plugin, which does quests for you automatically where possible. Uses MappingTheRealm to travel to every quest objective, and tries to automatically complete all steps along the way.\n\nNot all quests are supported, check the quest journal (/qst journal) for an updated list.\n\nIf you agree, Questionable shares whether each quest path worked, so broken paths get fixed sooner. It asks first, and never sends your character name, account or IP address.\n\nRequired Plugins: MappingTheRealm, TextAdvance\nRecommended for combat: Boss Mod",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Isaiahfeldt/Questionable",
     "Tags": [
@@ -130,13 +130,13 @@
     "LoadPriority": 0,
     "IconUrl": "https://puni.sh/api/plugins/icon/94",
     "Punchline": "A tiny quest helper plugin.",
-    "Changelog": "Isaiahfeldt fork: experimental BossMod Reborn combat and solo quest-battle support. Uses Dalamud shared quest icons. In-game testing required.",
+    "Changelog": "Isaiahfeldt fork: synced with upstream 16.1.0.6. Rotation Solver Reborn is back as a combat plugin. BossMod Reborn moves and dodges while Rotation Solver or Wrath Combo attacks. In-game testing required.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Isaiahfeldt/ffxiv/main/plugins/Questionable/15.756.3.65/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Isaiahfeldt/ffxiv/main/plugins/Questionable/15.756.3.65/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Isaiahfeldt/ffxiv/main/plugins/Questionable/15.756.3.65/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Isaiahfeldt/ffxiv/main/plugins/Questionable/16.1.0.7/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Isaiahfeldt/ffxiv/main/plugins/Questionable/16.1.0.7/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Isaiahfeldt/ffxiv/main/plugins/Questionable/16.1.0.7/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1796429807"
+    "LastUpdate": "1798429442"
   }
 ]
