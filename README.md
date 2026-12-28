@@ -8,17 +8,19 @@ One custom Dalamud repository for these plugins:
 | Artisan (fork) | Crafting fork with one-click ingredient marketboard search | `/artisan` |
 | Dualcast Gem | Movable Red Mage Dualcast/Swiftcast gem | `/dualcastgem` |
 | Auto Grit | Configurable stance for all tanks on combat or PvE duty entry | `/autogrit` |
-| Questionable (fork) | Quest automation with experimental BossMod Reborn support | `/qst` |
+| Questionable (fork) | Quest automation with experimental BossMod Reborn and Rotation Solver support | `/qst` |
 
 ## Questionable fork — available for in-game testing
 
-**15.756.3.65** is available through this feed. Source: [Isaiahfeldt/Questionable](https://github.com/Isaiahfeldt/Questionable), [exact release source](https://github.com/Isaiahfeldt/Questionable/tree/eb4a9b7fe). BossMod Reborn support was merged in [PR #1](https://github.com/Isaiahfeldt/Questionable/pull/1).
+**16.1.0.7** is based on upstream 16.1.0.6. Source: [Isaiahfeldt/Questionable](https://github.com/Isaiahfeldt/Questionable), [exact release source](https://github.com/Isaiahfeldt/Questionable/tree/2e6e4cb54d06358757d214228884fcde720ab919), [PR #4](https://github.com/Isaiahfeldt/Questionable/pull/4).
 
-This adds Reborn detection, combat and solo quest-battle integration, and settings cleanup while preserving original Boss Mod support. Load only one BossMod variant. RSR remains a separate normal-combat option; solo quest battles use the loaded BossMod variant.
+- **Fights:** pick Rotation Solver Reborn or Wrath Combo on the Basics page. It attacks while BossMod Reborn (or Boss Mod) moves and dodges. Load only one BossMod variant.
+- **Travel:** Questionable now needs MappingTheRealm. Keep vnavmesh loaded for AutoDuty, which runs dungeons and trials.
+- **Solo quest battles:** with BossMod Reborn 7.5.8.39, do these yourself. Later Reborn versions are expected to work.
 
-The Release build passes with zero warnings/errors, and all 12 isolated compatibility checks pass. Inline quest icons now use Dalamud shared textures instead of ImageSharp, removing that licensed build dependency. **In-game validation remains pending**, including icon appearance, solo-duty movement/actions, and cleanup on completion or cancellation.
+The build has no errors and Questionable's tests pass. **In-game validation is pending.**
 
-Refresh `/xlplugins` and install Questionable from this repository. If Questionable is already installed from another repository, back up its configuration and reinstall from this feed if Dalamud retains the old source. Do not load upstream and fork copies simultaneously. No additional feed URL is required.
+To go back to 15.756.3.65: revert the feed change on `main`, then delete Questionable in `/xlplugins` and install it again. Dalamud doesn't downgrade a plugin by itself.
 
 ## Install
 
@@ -73,7 +75,8 @@ Source: [Isaiahfeldt/Artisan](https://github.com/Isaiahfeldt/Artisan). The packa
 
 - **Artisan 5.0.3.2**: upstream 5.0.3, named-list commands (`/artisan retainer-main`), and Ctrl-click/context-menu marketboard search that closes open listings and submits automatically.
 - **Dagobert 1.15.1.0**: upstream localized price-menu fix and optional closing of the retainer list; per-run identity-checked caching, scheduling, random delay, and retainer selection remain available.
-- **Questionable 15.756.3.65**, **Auto Grit 0.2.0.0**, and **Dualcast Gem 0.2.0.0** remain current in this feed.
+- **Questionable 16.1.0.7**: upstream 16.1.0.6, with Rotation Solver Reborn or Wrath Combo attacking while BossMod Reborn moves.
+- **Auto Grit 0.2.0.0** and **Dualcast Gem 0.2.0.0** remain current in this feed.
 
 Refresh Dalamud's plugin installer and install updates. Release builds and custom checks passed; test the changed Artisan list UI and automation in-game.
 
